@@ -52,3 +52,6 @@ Desarrollado por **VINCULAR BUSINESS** · (387) 4484132 · vincularbusiness@gmai
 ## V27.64 · estética final de Vincular Business (06/12/2026)
 - Negro y naranja como el resto de las demos; Configuración por secciones con **Funciones** que se prenden y apagan. Plan VB Pro (sistema personalizado al rubro). No cambia ninguna función.
 - Se aplica con `python3 <AlmacenRAVE>/tools/demos/vb_final.py pro index.html` (idempotente).
+
+## V27.67 · frente de la tienda (06/12/2026)
+- Portada de corralón (entrega en obra, precio por cantidad, categorías con íconos, lo más pedido, cómo comprar). Se aplica con `VBF_EXTRA=<AlmacenRAVE>/tools/demos/vb_rubro_corralon.js:<AlmacenRAVE>/fuente/modulos/perfiles/p52-vb-frente.js`.
