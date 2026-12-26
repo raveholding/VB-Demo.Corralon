@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>Corralón Demo · Demo</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23242220'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23c9963e' font-family='Georgia,serif' font-weight='700'%3ER%3C/text%3E%3C/svg%3E">
-<script>window.RAVE_BUILD={"ver": "2026-12-25 17:36 UTC", "variant": "demo", "db": "vb-demo-vb-demo-corralon-v2", "publicUrl": "https://raveholding.github.io/vb-demo.corralon/", "profile": "kini", "capas": ["rubro", "corralon"]};window.RAVE_CLOUD={"url": "", "key": "", "slug": ""};(function(){/* V27.6 · Cada demo guarda lo suyo: todas comparten raveholding.github.io y sin esto se mezclan datos entre demos (y con un sistema real abierto en el mismo navegador). */var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||window.__vbNS)return;var ns=window.__vbNS=B.db+'|';try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,P=function(st,x){x=String(x);return st===window.localStorage&&x.indexOf(ns)!==0?ns+x:x};S.getItem=function(x){return g.call(this,P(this,x))};S.setItem=function(x,v){return s.call(this,P(this,x),v)};S.removeItem=function(x){return r.call(this,P(this,x))};}catch(e){}try{var I=window.indexedDB,o=I.open.bind(I),d=I.deleteDatabase.bind(I),N=function(n){n=String(n);return n===B.db||n.indexOf(ns)===0?n:ns+n};I.open=function(n,v){return v===undefined?o(N(n)):o(N(n),v)};I.deleteDatabase=function(n){return d(N(n))};}catch(e){}try{var BC=window.BroadcastChannel;if(BC){var W=function(n){return new BC(ns+n)};W.prototype=BC.prototype;window.BroadcastChannel=W;}}catch(e){}})();(function(){/* V27.6 · Reiniciar demo: borra SÓLO lo de esta demo (sus datos del navegador, su base y la de tarjetas) y recarga con los ejemplos frescos, fechados hoy. */
+<script>window.RAVE_BUILD={"ver": "2026-12-26 00:01 UTC", "variant": "demo", "db": "vb-demo-vb-demo-corralon-v2", "publicUrl": "https://raveholding.github.io/vb-demo.corralon/", "profile": "kini", "capas": ["rubro", "corralon"]};window.RAVE_CLOUD={"url": "", "key": "", "slug": ""};(function(){/* V27.6 · Cada demo guarda lo suyo: todas comparten raveholding.github.io y sin esto se mezclan datos entre demos (y con un sistema real abierto en el mismo navegador). */var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||window.__vbNS)return;var ns=window.__vbNS=B.db+'|';try{var S=Storage.prototype,g=S.getItem,s=S.setItem,r=S.removeItem,P=function(st,x){x=String(x);return st===window.localStorage&&x.indexOf(ns)!==0?ns+x:x};S.getItem=function(x){return g.call(this,P(this,x))};S.setItem=function(x,v){return s.call(this,P(this,x),v)};S.removeItem=function(x){return r.call(this,P(this,x))};}catch(e){}try{var I=window.indexedDB,o=I.open.bind(I),d=I.deleteDatabase.bind(I),N=function(n){n=String(n);return n===B.db||n.indexOf(ns)===0?n:ns+n};I.open=function(n,v){return v===undefined?o(N(n)):o(N(n),v)};I.deleteDatabase=function(n){return d(N(n))};}catch(e){}try{var BC=window.BroadcastChannel;if(BC){var W=function(n){return new BC(ns+n)};W.prototype=BC.prototype;window.BroadcastChannel=W;}}catch(e){}})();(function(){/* V27.6 · Reiniciar demo: borra SÓLO lo de esta demo (sus datos del navegador, su base y la de tarjetas) y recarga con los ejemplos frescos, fechados hoy. */
 var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||window.vbDemoReset)return;var ns=B.db+'|';
 window.vbDemoReset=function(sinPreguntar){
  var go=function(){try{var ks=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);if(k&&k.indexOf(ns)===0)ks.push(k);}ks.forEach(function(k){localStorage.removeItem(k);});}catch(e){}
@@ -27,7 +27,7 @@ var poner=function(){if(!document.getElementById('vb-rst-css')){var st=document.
  var side=document.getElementById('side');if(side&&!side.querySelector('.vb-rst')){var b=document.createElement('button');b.type='button';b.className='vb-rst';b.textContent='↺ Reiniciar demo';b.onclick=function(){window.vbDemoReset();};side.appendChild(b);}
  var box=document.querySelector('#login .lbox')||((document.getElementById('lp')||document.getElementById('pin')||{}).parentElement);if(box&&box.nodeType===1&&!box.querySelector('.vb-rst-login')){var w=document.createElement('div');w.className='vb-rst-login';w.innerHTML='<button type="button" class="vb-rst">↺ Reiniciar demo (dejarla como nueva)</button>';w.firstChild.onclick=function(){window.vbDemoReset();};var ref=[].slice.call(box.querySelectorAll('p')).find(function(p){return /Olvidaste/.test(p.textContent);});if(ref)ref.parentElement.insertBefore(w,ref.nextSibling);else box.appendChild(w);}};
 var mo=new MutationObserver(function(){poner();});var arr=function(){poner();mo.observe(document.body,{childList:true,subtree:true});};
-if(document.body)arr();else document.addEventListener('DOMContentLoaded',arr);})();(function(){/* V27.11 · demo siempre al día: si se publicó una versión nueva, se borran SÓLO los datos de esta demo guardados en el navegador y arranca con los ejemplos de la versión nueva */var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||!window.__vbNS)return;var ns=window.__vbNS,k='__build',cur=String(B.ver||'');try{if(localStorage.getItem(k)===cur)return;var ks=[];for(var i=0;i<localStorage.length;i++){var x=localStorage.key(i);if(x&&x.indexOf(ns)===0)ks.push(x);}ks.forEach(function(x){localStorage.removeItem(x);});try{sessionStorage.clear();}catch(e){}try{indexedDB.deleteDatabase(B.db);indexedDB.deleteDatabase('rave-card');}catch(e){}localStorage.setItem(k,cur);}catch(e){}})();window.RAVE_DEMO={"nombre": "Corralón Demo", "slogan": "Corralones y materiales para la construcción · demo de Vincular Business", "canal": "both", "mods": ["pos_hold", "price_hist", "price_bulk", "labels", "count", "hr_vales", "orders", "depots", "stockpile"], "plan": "pro", "pantallas": [], "catalogo": "corralon", "fijo": true, "cli": false, "rubro": ""};</script>
+if(document.body)arr();else document.addEventListener('DOMContentLoaded',arr);})();(function(){/* V27.11 · demo siempre al día: si se publicó una versión nueva, se borran SÓLO los datos de esta demo guardados en el navegador y arranca con los ejemplos de la versión nueva */var B=window.RAVE_BUILD;if(!B||B.variant!=='demo'||!window.__vbNS)return;var ns=window.__vbNS,k='__build',cur=String(B.ver||'');try{if(localStorage.getItem(k)===cur)return;var ks=[];for(var i=0;i<localStorage.length;i++){var x=localStorage.key(i);if(x&&x.indexOf(ns)===0)ks.push(x);}ks.forEach(function(x){localStorage.removeItem(x);});try{sessionStorage.clear();}catch(e){}try{indexedDB.deleteDatabase(B.db);indexedDB.deleteDatabase('rave-card');}catch(e){}localStorage.setItem(k,cur);}catch(e){}})();window.RAVE_DEMO={"nombre": "Corralón Demo", "slogan": "Corralones y materiales para la construcción · demo de Vincular Business", "canal": "both", "mods": ["pos_hold", "price_hist", "price_bulk", "labels", "count", "hr_vales", "orders", "depots", "stockpile"], "plan": "pro", "pantallas": [], "catalogo": "corralon", "fijo": true, "cli": false, "muestra": false, "rubro": ""};</script>
 <script>(function(){try{var V="data:image/svg+xml,"+encodeURIComponent("<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='#242220'/><path d='M15 16h9l8 22 8-22h9L37 48h-10z' fill='#FF841A'/></svg>");[].forEach.call(document.querySelectorAll('link[rel~="icon"]'),function(l){l.href=V;});}catch(e){}
 try{if(/^#(acceso|panel)/.test(location.hash)&&!/[?&]rubro=/.test(location.search)&&window.name!=='vb2-tienda')return;var s=document.createElement('style');s.id='vb2-tapa-css';s.textContent='#vb2-tapa{position:fixed;inset:0;z-index:2147483646;background:#0b0b0d;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;color:#f4f1ea;font:600 15px Inter,system-ui,sans-serif;transition:opacity .25s}#vb2-tapa i{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:#FF841A;animation:vb2g .8s linear infinite}@keyframes vb2g{to{transform:rotate(360deg)}}';document.head.appendChild(s);var t=document.createElement('div');t.id='vb2-tapa';t.innerHTML='<i></i><span>Abriendo la demo…</span>';document.documentElement.appendChild(t);setTimeout(function(){var x=document.getElementById('vb2-tapa');if(x)x.remove();},9000);}catch(e){}})();</script>
 <style>
@@ -852,6 +852,8 @@ var QR = (function(){
 const $=(s,r=document)=>r.querySelector(s);
 const $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* V28.5 · último número usado por una caja: si un equipo toma un número que ya se usó, los tickets siguen y no arrancan otra vez en 1 */
+const seqDe=(L,pre,loc)=>(L||[]).reduce((a,x)=>{const n=x&&typeof x.n==='string'&&x.n.startsWith(pre)?+x.n.slice(pre.length):0;return n>a?n:a;},+loc||0);
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,8);
 const restrOn=()=>!(typeof S!=='undefined'&&S&&S.cfg&&S.cfg.restricted===false); /* V26.63: venta restringida por edad (alcohol/tabaco) */
 const now=()=>window.__now?window.__now():Date.now();
@@ -2274,7 +2276,7 @@ function commitSale(method,arca,channel,lines,opts){
  method=pays.length>1?'mixto':pays[0].m;
  let cr={ok:1};if(pc.fiadoAmt>0){cr=wsCreditCheck(cust,pc.fiadoAmt);if(cr.err)return cr;}
  let stampRes=null;if(opts.stampCode){if(!cust)return{err:'El código de sello necesita un cliente.'};stampRes=resolveStamp(opts.stampCode,cust.id);if(!stampRes.ok)return{err:'Sello: '+stampRes.msg};}
- const c=S.tenant.caja;S.seq[c]=(S.seq[c]||0)+1;const digital=method==='qr'||method==='modo';
+ const c=S.tenant.caja;S.seq[c]=seqDe(S.sales,c+'-',S.seq[c])+1;const digital=method==='qr'||method==='modo';
  pays.forEach(p=>{p.fee=(digital||p.m==='fiado')?0:Math.round(p.a*((S.cfg.fee[p.m]||0))/100);});
  const fiadoAmt=pc.fiadoAmt;
  const sale={id:opts.saleId||uid(),n:c+'-'+S.seq[c],ts:now(),user:user?user.name:'sistema',caja:c,sessId:sess.id,items:lines.map((l,i)=>({pid:l.pid,name:l.name,rubro:l.rubro,qty:l.qty,price:l.price,cost:isKit(prod(l.pid))?kitCost(prod(l.pid)):l.cost,list:l.list,disc:alloc[i]||0,...(l.porG?{porG:l.porG,g:Math.round(l.qty*l.porG)}:{}),...(isKit(prod(l.pid))?{kit:kitSnap(l.pid)}:{}),...(W&&l.rule?{lr:l.rule,ll:l.lst||'',lb:l.base||0}:{}),...(l.src?{src:l.src}:{})})),total,method,
@@ -5015,7 +5017,7 @@ const QT_TXT={vigente:'Vigente',vencido:'Vencido',convertido:'Convertido en vent
 const qtTotal=q=>q.lines.reduce((a,l)=>a+Math.round(l.qty*l.price),0);
 function qtCartBtn(){if(!pos.lines.length){pos.quote='';return'';}return pos.lines.length&&!pos.quote?`<button class="btn" style="width:100%;margin-top:.4rem;white-space:normal" data-act="qtSave">Guardar como presupuesto (no descuenta stock)</button>`:(pos.quote?`<p class="sm okbox" style="margin-top:.4rem">Cargado desde el presupuesto <b>${esc((quotes().find(q=>q.id===pos.quote)||{}).n||'')}</b>: al cobrar queda convertido. <button class="btn sm" data-act="qtUnlink">Desvincular</button></p>`:'');}
 function qtCreate(f){if(!f.lines||!f.lines.length)return{err:'El presupuesto está vacío.'};for(const l of f.lines){if(!(l.qty>0)||!(l.price>0))return{err:'Cantidad y precio deben ser mayores a cero.'};if(!prod(l.pid))return{err:'Producto inexistente.'};}
- const days=Math.max(1,Math.min(90,+f.days||7));const c=S.tenant.caja;S.seqQ=S.seqQ||{};S.seqQ[c]=(S.seqQ[c]||0)+1;const cust=f.cust?custById(f.cust):null;
+ const days=Math.max(1,Math.min(90,+f.days||7));const c=S.tenant.caja;S.seqQ=S.seqQ||{};S.seqQ[c]=seqDe(quotes(),'P'+c+'-',S.seqQ[c])+1;const cust=f.cust?custById(f.cust):null;
  const q={id:uid(),n:'P'+c+'-'+S.seqQ[c],ts:now(),exp:now()+days*86400000,days,user:user?user.name:'sistema',cust:cust?cust.id:'',custName:cust?custFull(cust):String(f.name||'').replace(/[<>]/g,'').slice(0,60),
   lines:f.lines.map(l=>({pid:l.pid,name:l.name,rubro:l.rubro,qty:l.qty,price:l.price,unit:l.unit,list:l.list,cost:l.cost})),note:String(f.note||'').replace(/[<>]/g,'').slice(0,200),state:'vigente',sale:''};
  q.total=qtTotal(q);quotes().push(q);audit('PRESUPUESTO',q.n+' · '+money(q.total)+' · vence '+dmy(dkey(q.exp))+(q.custName?' · '+q.custName:''));save();return{q};}
@@ -7541,12 +7543,20 @@ A.pySale=el=>{const o=S.pya.find(x=>x.id===el.dataset.id);const lines=o.items.ma
 
 /* ===== Integraciones ===== */
 const EVL={'sale.created':'Venta creada','payment.pending':'Cobro pendiente','payment.approved':'Cobro aprobado','payment.rejected':'Cobro rechazado','cash.movement':'Movimiento de caja','cash.closed':'Caja cerrada','pedidosya.order':'Pedido PedidosYa','pedidosya.status':'Estado PedidosYa','sale.voided':'Venta anulada','webhook.duplicado':'Webhook duplicado (ignorado)'};
-reg('integ','Integraciones','plug','integrations',()=>{const I=S.integ,G=I.google;const pend=S.sales.filter(s=>s.status==='pendiente');
- const prov=(k,t,desc)=>`<div class="card"><div class="row"><h3 class="sp">${t}</h3><span class="tag sim">${IS_CLIENT?'PENDIENTE DE CONFIGURACIÓN':'SIMULADO'}</span><span class="tag ${I[k].on?'ok':''}">${I[k].on?'Conectado (sandbox)':'No configurada'}</span></div><p class="sm mut">${desc}</p>
+/* V28.6 · estado real de Mercado Pago en el sistema del cliente: sale de los cobros que ya trajo la nube, no de un interruptor */
+let MPE=null,mpeAt=0;
+async function mpeLoad(){if(!IS_CLIENT||typeof pushCloud!=='function'||!pushCloud()||now()-mpeAt<30000)return;mpeAt=now();try{const L=await rpc('mp_pagos_leer',{p_comercio:cl.comercio.id,p_desde:new Date(now()-30*864e5).toISOString()})||[];MPE={n:L.length,u:L[0]||null,ok:L.find(p=>p.estado==='approved')||null};}catch(e){MPE={err:1};}
+ const c=document.getElementById('mp-real');if(c&&curScreen==='integ')c.innerHTML=mpeHtml();}
+function mpeHtml(){const m=MPE;const fee=S.cfg.fee.qr;const tag=!m?'<span class="tag">Consultando…</span>':m.err?'<span class="tag warn">No se pudo consultar</span>':m.n?'<span class="tag ok">Conectado</span>':'<span class="tag warn">Esperando el primer cobro</span>';
+ return `<div class="row"><h3 class="sp">Mercado Pago</h3>${tag}</div><p class="sm mut">Avisa en pantalla y en voz alta cuando entra una transferencia o un cobro a la cuenta de Mercado Pago del negocio. Lo confirma Mercado Pago, no un comprobante.</p>
+  ${m&&m.ok?`<p class="sm">Último cobro recibido: <b>${money(m.ok.monto)}</b> · ${esc(fmtDT(Date.parse(m.ok.fecha)))}. En los últimos 30 días: <b>${m.n}</b>.</p>`:m&&!m.err&&!m.n?'<p class="sm">Todavía no llegó ningún cobro en los últimos 30 días. Hacé una transferencia chica a la cuenta: en uno o dos minutos tiene que figurar acá.</p>':m&&m.err?'<p class="sm">Revisá la conexión a internet y volvé a entrar a esta pantalla.</p>':''}
+  <label for="fee-qr">Comisión del proveedor (%) — cargala desde tu contrato</label><input id="fee-qr" data-fee="qr" inputmode="decimal" placeholder="0" value="${fee?esc(String(fee).replace('.',',')):''}" autocomplete="off">`;}
+reg('integ','Integraciones','plug','integrations',()=>{setTimeout(mpeLoad,0);const I=S.integ,G=I.google;const pend=S.sales.filter(s=>s.status==='pendiente');
+ const prov=(k,t,desc)=>`<div class="card"><div class="row"><h3 class="sp">${t}</h3><span class="tag sim">${IS_CLIENT?'PENDIENTE DE CONFIGURACIÓN':'SIMULADO'}</span>${IS_CLIENT?'':`<span class="tag ${I[k].on?'ok':''}">${I[k].on?'Conectado (sandbox)':'No configurada'}</span>`}</div><p class="sm mut">${desc}</p>
   <label for="fee-${k==='mp'?'qr':k}">Comisión del proveedor (%) — cargala desde tu contrato [VERIFICAR]</label><input id="fee-${k==='mp'?'qr':k}" data-fee="${k==='mp'?'qr':k}" inputmode="decimal" placeholder="0" value="${S.cfg.fee[k==='mp'?'qr':k]?esc(String(S.cfg.fee[k==='mp'?'qr':k]).replace('.',',')):''}" autocomplete="off">
   <div class="row" style="margin-top:.6rem"><button class="btn ${I[k].on?'':'gold'}" data-act="intToggle" data-k="${k}">${I[k].on?'Desconectar':'Conectar'}</button></div></div>`;
- return `<h1>Integraciones</h1><div class="warnbox">${IS_CLIENT?'Las conexiones externas (Mercado Pago, MODO, PedidosYa, Google) están <b>pendientes de configuración</b>: por ahora no envían nada. Las credenciales reales se cargan siempre en el servidor, nunca en este archivo.':'En esta demo las conexiones son <b>simuladas</b> para evaluar pantallas y flujos. Nada se envía a Mercado Pago, MODO, PedidosYa ni Google. Las credenciales reales irán siempre en el servidor, nunca en este archivo.'}</div>
- <div class="grid g2">${prov('mp','Mercado Pago','Cobro por QR/checkout. Se crea la orden en el servidor y el webhook firmado confirma el pago. Registra monto bruto, comisión y neto.')}${prov('modo','MODO','Cobro con MODO, mismo esquema asíncrono: orden → webhook → bruto, comisión y neto en el cierre.')}${prov('pya','PedidosYa','Recepción de pedidos por webhook y cambio de estado. Tabla externa dedicada; la venta se registra al entregarse.')}
+ return `<h1>Integraciones</h1><div class="warnbox">${IS_CLIENT?'MODO, PedidosYa y Google están <b>pendientes de configuración</b>: por ahora no envían nada. Mercado Pago muestra abajo su estado real. Las credenciales reales se cargan siempre en el servidor, nunca en este archivo.':'En esta demo las conexiones son <b>simuladas</b> para evaluar pantallas y flujos. Nada se envía a Mercado Pago, MODO, PedidosYa ni Google. Las credenciales reales irán siempre en el servidor, nunca en este archivo.'}</div>
+ <div class="grid g2">${IS_CLIENT&&typeof CLOUD!=='undefined'&&CLOUD.on?`<div class="card" id="mp-real">${mpeHtml()}</div>`:prov('mp','Mercado Pago','Cobro por QR/checkout. Se crea la orden en el servidor y el webhook firmado confirma el pago. Registra monto bruto, comisión y neto.')}${prov('modo','MODO','Cobro con MODO, mismo esquema asíncrono: orden → webhook → bruto, comisión y neto en el cierre.')}${prov('pya','PedidosYa','Recepción de pedidos por webhook y cambio de estado. Tabla externa dedicada; la venta se registra al entregarse.')}
  <div class="card"><div class="row"><h3 class="sp">WhatsApp</h3><span class="tag ok">Funciona de verdad</span></div><p class="sm mut">Abre WhatsApp con el texto ya escrito; una persona lo revisa y lo envía. No es envío automático.</p>
   <label for="wa-n">WhatsApp del comercio (pedidos del menú), formato 549…</label><input id="wa-n" data-cfg="wa" value="${esc(S.tenant.wa)}" inputmode="numeric"><label for="wa-r">Destino del arqueo (opcional; vacío = elegís el contacto)</label><input id="wa-r" data-cfg="waReport" value="${esc(S.tenant.waReport||'')}" inputmode="numeric" placeholder="549…">
   <div class="row" style="margin-top:.6rem"><button class="btn" data-act="waWeb">Abrir WhatsApp Web</button><button class="btn" data-act="waTest">Probar mensaje</button></div><p class="sm mut" style="margin-top:.5rem">WhatsApp Business API: <span class="tag warn">Pendiente de configuración</span> (cuenta, plantillas aprobadas y servidor).</p></div>
@@ -10514,6 +10524,13 @@ function canon(o){if(o===null||typeof o!=='object')return JSON.stringify(o===und
  return'{'+Object.keys(o).filter(k=>o[k]!==undefined).sort().map(k=>JSON.stringify(k)+':'+canon(o[k])).join(',')+'}';}
 /* ---------- almacenamiento local (IndexedDB, misma base que el sistema) ---------- */
 async function kvGet(k){try{const db=await idb();return await new Promise(res=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>res(null);});}catch(e){return null;}}
+/* V28.4 · lectura que distingue «no hay dato» de «no se pudo leer»: si falla, reintenta; antes un tropiezo del navegador al arrancar
+   hacía pasar al equipo por nuevo y le pisaba su identidad */
+async function kvLeer(k){for(let i=0;i<4;i++){try{const db=await idb();return{ok:true,v:await new Promise((res,rej)=>{const q=db.transaction('kv').objectStore('kv').get(k);q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error);})};}catch(e){await new Promise(f=>setTimeout(f,150*(i+1)));}}return{ok:false,v:null};}
+/* copia de la identidad del equipo (sin datos ni claves): su código y su número de caja, por si se pierde la base del navegador */
+const EQ_LS='vb.equipo|'+DBNAME;
+const eqCopia=()=>{try{const o=JSON.parse(localStorage.getItem(EQ_LS)||'null');return o&&/^d\w{8,}$/.test(o.dev||'')?o:null;}catch(e){return null;}};
+function eqGuarda(){try{if(!cl.ready||!cl.dev||!cl.comercio)return;localStorage.setItem(EQ_LS,JSON.stringify({dev:cl.dev,caja:+S.tenant.caja||1,cid:cl.comercio.id}));}catch(e){}}
 async function kvPut(k,v){try{const db=await idb();await new Promise((res,rej)=>{const t=db.transaction('kv','readwrite');t.objectStore('kv').put(v,k);t.oncomplete=res;t.onerror=()=>rej(t.error);});return true;}catch(e){return false;}}
 async function kvDel(k){try{const db=await idb();db.transaction('kv','readwrite').objectStore('kv').delete(k);}catch(e){}}
 /* ---------- HTTP ---------- */
@@ -10641,7 +10658,8 @@ async function sealPii(col,id,w){if(!col||!col.pii||!col.pii.length)return w;con
 async function openPii(col,id,d){if(!d||!d.__pii)return d;const o=Object.assign({},d);const box=o.__pii;delete o.__pii;
  try{Object.assign(o,await openJ(box,cl.dek,'pii|'+cl.comercio.id+'|'+col.c+'|'+id));}catch(e){o.__piiError=true;}return o;}
 /* ---------- meta local ---------- */
-async function cloudMetaSave(){await kvPut('cloud',{v:1,ses:cl.ses,uid:cl.uid,email:cl.email,rol:cl.rol,nombre:cl.nombre,comercio:cl.comercio,dev:cl.dev,snum:cl.snum,fp:cl.fp,base:cl.base,outStock:cl.outStock,cursor:cl.cursor,dekWrap:cl.dekWrap||null,rejects:cl.rejects.slice(-30),pubHash:cl.pubHash||'',adopted:cl.adopted,cajaNo:cl.cajaNo,lastOk:cl.lastOk});}
+async function eqRelee(){if(!cl.sinLeer)return;const z=await kvLeer('cloud');if(!z.ok)return;cl.sinLeer=false;if(z.v&&z.v.dev){cl.dev=z.v.dev;cl.snum=z.v.snum||0;cl.meta=z.v;}}
+async function cloudMetaSave(){if(cl.sinLeer&&!cl.ready){await eqRelee();if(cl.sinLeer)return;}eqGuarda();await kvPut('cloud',{v:1,ses:cl.ses,uid:cl.uid,email:cl.email,rol:cl.rol,nombre:cl.nombre,comercio:cl.comercio,dev:cl.dev,snum:cl.snum,fp:cl.fp,base:cl.base,outStock:cl.outStock,cursor:cl.cursor,dekWrap:cl.dekWrap||null,rejects:cl.rejects.slice(-30),pubHash:cl.pubHash||'',adopted:cl.adopted,cajaNo:cl.cajaNo,lastOk:cl.lastOk});}
 /* ---------- empujar cambios ---------- */
 function outSum(pid){return cl.outStock.reduce((a,m)=>a+(m.pid===pid?m.d:0),0);}
 function queueStock(){for(const p of S.products){if(!p||!p.id)continue;const b=cl.base[p.id]===undefined?0:cl.base[p.id];const d=r3((+p.stock||0)-b);
@@ -10722,10 +10740,12 @@ function cloudBadge(){const el=document.getElementById('cloudtag');if(!el)return
  else{el.className='tag ok';el.textContent='☁ Al día'+(n?' · '+n+' por subir':'');}}
 function pendingCount(){let n=cl.outStock.length;for(const it of collectAll())if(cl.fp[it.c+'|'+it.id]!==cyrb(canon(it.w)))n++;return n;}
 async function cloudBoot(){
- const meta=await kvGet('cloud');
- cl.dev=(meta&&meta.dev)||('d'+uid()+uid());cl.snum=(meta&&meta.snum)||0;cl.meta=meta||null;
+ const leido=await kvLeer('cloud'),meta=leido.v,cp=meta&&meta.dev?null:eqCopia();
+ cl.sinLeer=!leido.ok;
+ /* si vuelve por la copia, los movimientos de stock siguen con números nuevos para no repetir ninguno */
+ cl.dev=(meta&&meta.dev)||(cp&&cp.dev)||('d'+uid()+uid());cl.snum=(meta&&meta.snum)||(cp?Math.floor(Date.now()/1000):0);cl.meta=meta||null;
  S=DEF();S.users=[];
- if(!meta)await kvPut('cloud',{v:1,dev:cl.dev,snum:0});
+ if(!meta&&leido.ok)await kvPut('cloud',{v:1,dev:cl.dev,snum:cl.snum});
  CLOUD_HOOK=cloudHook;
  loadPubSnap().then(()=>{if(location.hash===''||location.hash==='#menu')pubReload();});
  const m=/access_token=([^&]+).*type=recovery/.exec(location.hash);if(m){history.replaceState(null,'',location.pathname+location.search+'#acceso');cl.recoveryToken=decodeURIComponent(m[1]);}
@@ -10773,11 +10793,9 @@ A.cloudGo=async el=>{const mode=el.dataset.mode;lerr('');el.disabled=true;
  }catch(e){lerr(errTxt(e));}finally{el.disabled=false;}};
 /* V26.47 · número de caja ocupado: explica por qué (cada navegador/equipo reserva su número para que los tickets no se repitan),
    muestra qué cajas están en uso, por quién y su último ingreso, y propone el primer número libre */
-/* V27.91 · el número del equipo se asigna solo en celulares y para quien no es administrador: antes el cartel trababa el ingreso, y al
-   cancelarlo el equipo quedaba con un número repetido. En la computadora el administrador sigue eligiendo (puede recuperar el suyo). */
-async function cajaNroSolo(fuerza){const cel=typeof matchMedia==='function'&&matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<=820;
- if(!fuerza&&!cel&&cl.rol==='admin')return null;
- try{const L=await sel('cajas?comercio_id=eq.'+cl.comercio.id+'&select=nro')||[];const u=new Set(L.map(x=>+x.nro));for(let i=1;i<=99;i++)if(!u.has(i))return String(i);}catch(e){}return null;}
+/* V27.91 / V28.4 · el número del equipo se asigna solo, siempre: el cartel trababa el ingreso. Para recuperar un número está
+   Nube → Números de caja de los equipos → «Usar en este equipo». El cartel queda sólo si no se pudo leer la lista. */
+async function cajaNroSolo(){try{const L=await sel('cajas?comercio_id=eq.'+cl.comercio.id+'&select=nro');if(!Array.isArray(L))return null;const u=new Set(L.map(x=>+x.nro));for(let i=1;i<=99;i++)if(!u.has(i))return String(i);}catch(e){}return null;}
 async function askCajaNro(cur){let L=[];try{L=await sel('cajas?comercio_id=eq.'+cl.comercio.id+'&select=nro,nombre,visto&order=nro')||[];}catch(e){L=[];}
  const used=new Set(L.map(x=>+x.nro));let free=1;while(used.has(free)&&free<99)free++;
  const f=t=>{try{return fmtDT(new Date(t).getTime());}catch(e){return'';}};const o=L.find(x=>+x.nro===cur);
@@ -10804,6 +10822,7 @@ async function cloudFetchMember(email){
  if(!Array.isArray(mem)||!mem.length)return null;
  return mem.find(m=>m.comercios&&m.comercios.slug===CLOUD.slug)||mem[0];}
 async function cloudSignInFlow(email,pass,opts){
+ await eqRelee();
  let offline=false,raw,mem=null,created=false;const meta=cl.meta||{};
  if(!opts.already){try{await signIn(email,pass);}catch(e){if(e.net&&meta.email===email&&meta.dekWrap&&meta.comercio){offline=true;}
   else{const alt=normCode(pass); /* V26.66: la clave temporal se puede escribir en minúsculas o sin guiones */
@@ -10851,12 +10870,14 @@ async function cloudSignInFlow(email,pass,opts){
  if(!st){S=created?DEF():blankState();S.users=[];cl.fp={};cl.base={};cl.outStock=[];cl.cursor=null;if(created){S.tenant.legal=cl.comercio.nombre;S.tenant.name=cl.comercio.nombre.slice(0,24);S.customers=[];}}
  else{S=st;S.users=[];}
  cl.ready=true;user={id:cl.uid,name:cl.nombre,role:cl.rol};
+ if(!st){const c=eqCopia();if(c&&c.dev===cl.dev&&c.cid===cl.comercio.id&&c.caja>=1&&c.caja<=99)S.tenant.caja=c.caja;}
+ try{if(navigator.storage&&navigator.storage.persist&&!/firefox/i.test(navigator.userAgent))navigator.storage.persist().catch(()=>{});}catch(e){} /* que el navegador no borre los datos del sistema por falta de espacio */
  if(!offline){let ok=true;for(let i=0;i<5&&ok;i++){try{ok=!(await rpc('registrar_caja',{p_comercio:cl.comercio.id,p_nro:+S.tenant.caja||1,p_disp:cl.dev,p_nombre:cl.nombre}));}catch(e){ok=false;break;}
-   if(ok){const n=(await cajaNroSolo())||await askCajaNro(+S.tenant.caja||1)||await cajaNroSolo(true);if(!n){break;}S.tenant.caja=Math.min(99,Math.max(1,parseInt(n,10)||1));}}}
+   if(ok){const n=(await cajaNroSolo())||await askCajaNro(+S.tenant.caja||1);if(!n){break;}S.tenant.caja=Math.min(99,Math.max(1,parseInt(n,10)||1));}}}
  await cloudMetaSave();
  audit('LOGIN','ingreso a la nube'+(offline?' (sin conexión)':'')+(cl.passReset?' · eligió su contraseña nueva (clave temporal)':''));if(cl.passReset){cl.passReset=false;setTimeout(()=>toast('Listo: tu contraseña nueva quedó guardada.'),600);}
  startTimers();
- if(!offline){try{await cloudSync(true);}catch(e){}if(cl.rol==='admin')await ensureClubKey();}
+ if(!offline){try{await cloudSync(true);}catch(e){}cajasViejas();if(cl.rol==='admin')await ensureClubKey();}
  await cloudPersistNow();
  location.hash='#panel/inicio';route();}
 function startTimers(){clearInterval(cl.timer);cl.timer=setInterval(()=>cloudSync(),15000);
@@ -11054,15 +11075,34 @@ reg('nube','Nube','globe','config',()=>{
 /* V26.47 · números de caja reservados por cada equipo; el administrador libera los de equipos que ya no se usan (19-liberar-caja.sql) */
 function cajasCardHtml(){return`<div class="card" id="cajas-card" style="margin-top:1rem"><h3>Números de caja de los equipos</h3>
  <p class="sm mut">Cada navegador o equipo reserva su número de caja para que los tickets no se repitan. Si un equipo ya no se usa (otra computadora, otro navegador o datos borrados), liberá su número. Liberarlo no borra ventas ni cierres.</p>
+ <p><button class="btn" data-act="nbCajasLimpiar">🧹 Quitar los que no se usan</button></p>
  <div id="nb-cajas" class="sm mut">Cargando…</div></div>`;}
+/* V28.5 · limpieza: queda el último equipo de cada usuario (y éste). Un equipo quitado por error vuelve a tomar un número solo al entrar. */
+const cajasSobran=L=>{const ult={};L.forEach(x=>{const u=x.usuario_id||x.nombre||'';const t=Date.parse(x.visto)||0;if(!ult[u]||t>ult[u].t)ult[u]={t,n:x.nro};});return L.filter(x=>x.dispositivo!==cl.dev&&ult[x.usuario_id||x.nombre||''].n!==x.nro);};
+const cajasLee=()=>sel('cajas?comercio_id=eq.'+cl.comercio.id+'&select=nro,nombre,visto,dispositivo,usuario_id&order=nro');
+A.nbCajasLimpiar=async()=>{if(cl.rol!=='admin')return;let L;try{L=await cajasLee()||[];}catch(e){return toast(errTxt(e),1);}
+ const so=new Set(cajasSobran(L).map(x=>x.nro)),rec=x=>Date.now()-(Date.parse(x.visto)||0)<2*864e5;
+ modal('Quitar los números que no se usan',`<p>Queda el último equipo de cada usuario. Los marcados se quitan de la lista.</p>
+  <div class="tw" style="max-height:46vh;overflow:auto"><table data-nosort data-vbt-off class="nocards"><thead><tr><th>Quitar</th><th>Caja</th><th>Equipo de</th><th>Último ingreso</th></tr></thead><tbody>${L.map(x=>{const mio=x.dispositivo===cl.dev;
+   return`<tr><td>${mio?'':`<input type="checkbox" data-lz="${+x.nro}" ${so.has(x.nro)&&!rec(x)?'checked':''} aria-label="Quitar la caja ${+x.nro}" style="width:24px;height:24px">`}</td><td><b>${+x.nro}</b></td><td>${esc(x.nombre||'—')}${mio?' <span class="tag ok">este equipo</span>':so.has(x.nro)&&rec(x)?' <span class="tag warn">entró hace poco</span>':''}</td><td>${x.visto?esc(fmtDT(Date.parse(x.visto))):'—'}</td></tr>`;}).join('')}</tbody></table></div>
+  <p class="sm mut">No se borran ventas, cajas ni cierres. No quites un equipo que esté vendiendo ahora. Si quitás uno de más, toma un número solo la próxima vez que entre.</p>`,
+ {okText:'Quitar los marcados',onOk:async w=>{const N=[...w.querySelectorAll('[data-lz]:checked')].map(i=>+i.dataset.lz);if(!N.length){w._err('Marcá al menos uno.');return false;}
+  const ok=[];try{for(const n of N){if(await rpc('liberar_caja',{p_comercio:cl.comercio.id,p_nro:n,p_disp:cl.dev}))ok.push(n);}}catch(e){w._err(errTxt(e)+(ok.length?' (se quitaron: '+ok.join(', ')+')':''));if(ok.length){audit('CAJA_LIBERADA','números de caja '+ok.join(', '));cajasInit();}return false;}
+  if(ok.length)audit('CAJA_LIBERADA','números de caja '+ok.join(', ')+' (limpieza)');toast(ok.length+(ok.length===1?' número quitado':' números quitados'));cajasInit();}});};
+/* al entrar un administrador se quitan solos los números de equipos sin ingresos hace más de 30 días */
+async function cajasViejas(){if(cl.rol!=='admin')return;try{const ok=[];for(const x of cajasSobran(await cajasLee()||[])){const t=Date.parse(x.visto);if(t&&Date.now()-t>30*864e5&&await rpc('liberar_caja',{p_comercio:cl.comercio.id,p_nro:x.nro,p_disp:cl.dev}))ok.push(x.nro);}if(ok.length)audit('CAJA_LIBERADA','números de caja '+ok.join(', ')+' (más de 30 días sin entrar)');}catch(e){}}
 async function cajasInit(){const box=document.getElementById('nb-cajas');if(!box||!CLOUD.on||cl.rol!=='admin')return;
  let L=[];try{L=await sel('cajas?comercio_id=eq.'+cl.comercio.id+'&select=nro,nombre,visto,dispositivo&order=nro')||[];}catch(e){box.textContent='No se pudo leer: '+errTxt(e);return;}
  if(!L.length){box.textContent='Sin números reservados.';return;}
  box.className='';box.innerHTML=`<div class="tw"><table data-nosort><thead><tr><th>Caja</th><th>Equipo de</th><th>Último ingreso</th><th></th></tr></thead><tbody>${L.map(x=>{const mine=x.dispositivo===cl.dev;
-  return`<tr><td><b>${+x.nro}</b></td><td>${esc(x.nombre||'—')}${mine?' <span class="tag ok">este equipo</span>':''}</td><td>${x.visto?esc(fmtDT(Date.parse(x.visto))):'—'}</td><td>${mine?'':`<button class="btn sm" data-act="nbCajaLib" data-id="${+x.nro}">Liberar</button>`}</td></tr>`;}).join('')}</tbody></table></div>`;}
+  return`<tr><td><b>${+x.nro}</b></td><td>${esc(x.nombre||'—')}${mine?' <span class="tag ok">este equipo</span>':''}</td><td>${x.visto?esc(fmtDT(Date.parse(x.visto))):'—'}</td><td>${mine?'':`<button class="btn sm" data-act="nbCajaLib" data-id="${+x.nro}">Liberar</button> <button class="btn sm" data-act="nbCajaUsar" data-id="${+x.nro}">Usar en este equipo</button>`}</td></tr>`;}).join('')}</tbody></table></div>`;}
 A.nbCajaLib=el=>{const n=+el.dataset.id;if(!(n>=1))return;modal('Liberar la caja '+n,`<p>El número <b>${n}</b> queda libre para otro equipo. Hacelo sólo si el equipo que lo usaba <b>ya no se usa</b>: si dos equipos vendieran con el mismo número, los tickets se repetirían.</p><p class="sm mut">No se borran ventas, cajas ni cierres.</p>`,
  {okText:'Liberar',onOk:async w=>{try{const ok=await rpc('liberar_caja',{p_comercio:cl.comercio.id,p_nro:n,p_disp:cl.dev});audit('CAJA_LIBERADA','número de caja '+n+(ok?'':' (ya estaba libre)'));toast(ok?'Caja '+n+' liberada':'Ese número ya estaba libre');cajasInit();}
   catch(e){const m=errTxt(e);toast(/liberar_caja|PGRST202|404|Could not find/i.test(m)?'Falta instalar en la nube la función para liberar números de caja (19-liberar-caja.sql). Avisale a Vincular Business.':m,1);}}});};
+A.nbCajaUsar=el=>{const n=+el.dataset.id;if(!(n>=1))return;modal('Usar la caja '+n+' en este equipo',`<p>Este equipo pasa a ser la caja <b>${n}</b>. Hacelo sólo si el equipo que la usaba <b>ya no se usa</b>: si dos equipos vendieran con el mismo número, los tickets se repetirían.</p><p class="sm mut">No se borran ventas, cajas ni cierres.</p>`,
+ {okText:'Usar la caja '+n,onOk:async w=>{if(S.sessions.some(s=>!s.closedAt&&s.caja===S.tenant.caja)){w._err('Este equipo tiene su propia caja abierta. Cerrala primero y después cambiá el número.');return false;}
+  try{await rpc('liberar_caja',{p_comercio:cl.comercio.id,p_nro:n,p_disp:cl.dev});if(!await rpc('registrar_caja',{p_comercio:cl.comercio.id,p_nro:n,p_disp:cl.dev,p_nombre:cl.nombre}))throw new Error('Ese número lo acaba de tomar otro equipo.');S.tenant.caja=n;audit('CAJA_LIBERADA','número de caja '+n+' pasado a este equipo');save();await cloudMetaSave();toast('Este equipo ahora es la caja '+n);rerender();}
+  catch(e){w._err(errTxt(e));return false;}}});};
 A.nbSync=async()=>{await cloudSync(true);await importAltas().catch(()=>{});toast(cl.lastErr?cl.lastErr:'Sincronizado',!!cl.lastErr);rerender();};
 A.nbPublish=async()=>{try{const r=await cloudPublishMenu(true);audit('MENU_NUBE','publicado v'+(r.version||'?'));toast('Menú publicado v'+r.version);rerender();}catch(e){toast(errTxt(e),1);}};
 A.nbAltas=async()=>{try{const n=await importAltas();toast(n?n+' altas nuevas del Club':'No hay altas nuevas');rerender();}catch(e){toast(errTxt(e),1);}};
@@ -16977,7 +17017,7 @@ if(typeof themeCardHtml==='function'&&typeof themePref==='function'){
       menú lateral sobrio, barra superior liviana y pantallas con aire. Configuración como el PDV: secciones a la izquierda y
       un panel con filas «título + explicación | control», con interruptores.
    2) Planes iguales a la web: Base · Crecer · Pro · Total (las claves internas siguen siendo esencial/mayorista/total y se suma pro).
-      Módulos sólo Pro y Total: Launch pad, Centro inteligente, Portero y seguridad (opcional), Estudio de diseño y Cartelera TV,
+      Módulos sólo Pro y Total: Portero y seguridad (opcional), Estudio de diseño y Cartelera TV,
       Notificaciones push y Finanzas (con Contabilidad). En Base y Crecer no aparecen en el menú y se ven en «Módulos» bloqueados.
    3) Funciones opcionales (Configuración → Funciones): cada una se prende o apaga y queda en Auditoría. */
 (function(){
@@ -16988,15 +17028,15 @@ const g=window;
 try{
  GI_PLANS.esencial={t:'VB Base',d:'Vender, caja y cierres, stock, precios y etiquetas, clientes y Club.'};
  GI_PLANS.mayorista={t:'VB Crecer',d:'Base + venta mayorista, cuenta corriente, personal, Atención al cliente y más módulos.'};
- GI_PLANS.pro={t:'VB Pro',d:'Crecer + Centro inteligente, Estudio de diseño y Cartelera TV, Notificaciones push y Finanzas.'};
+ GI_PLANS.pro={t:'VB Pro',d:'Crecer + Estudio de diseño y Cartelera TV, Finanzas y Contabilidad.'};
  GI_PLANS.total={t:'VB Total',d:'Todo el sistema: además asistente de voz e IA, bots y contabilidad completa, con prioridad en soporte.'};
  if(!GI_PORD.includes('pro'))GI_PORD.splice(GI_PORD.indexOf('total'),0,'pro');
  GI_EXIST.forEach(x=>{if(/^Finanzas|^Contabilidad|^Notificaciones push/.test(x.t))x.plan='pro';});
 }catch(e){}
 const enPlan=p=>{try{return giInPlan(p);}catch(e){return true;}};
 /* V27.86: sin Launch pad en las demos (p5p también lo saca del menú, Resumen y buscador) */
-const PRO=[['centro','Centro inteligente','Mapa del negocio, alertas y sugerencias en una sola pantalla.','✨'],
- ['estudio','Estudio de diseño','Carteles, promos y etiquetas con tus productos y precios, listos para imprimir o compartir.','🎨'],
+/* V28.7: tampoco el Centro inteligente (sólo en Almacén RAVE) */
+const PRO=[['estudio','Estudio de diseño','Carteles, promos y etiquetas con tus productos y precios, listos para imprimir o compartir.','🎨'],
  ['cartelera','Cartelera TV','Tus precios y promos en el televisor del local, con «AGOTADO» en vivo.','📺'],
  ['push','Notificaciones push','Avisos al celular de tus clientes: promos, pedidos listos y novedades del Club.','🔔'],
  ['finanzas','Finanzas','Flujo de fondos, a cobrar, a pagar, bancos y resultado del mes.','💰'],
@@ -17040,6 +17080,9 @@ function fxCard(){if(!user||user.role!=='admin')return'';const L=fxAll().filter(
 A.vbfFx=el=>{if(!user||user.role!=='admin')return toast('Sólo el administrador cambia las funciones',1);const f=fxAll().find(x=>x[0]===el.dataset.k);if(!f)return;
  let on=false;try{on=!!f[3]();}catch(e){}const r=f[4](!on);if(typeof r==='string'&&r)return toast(r,1);
  audit('FUNCION_'+(on?'APAGADA':'PRENDIDA'),f[1]);save();marcar();toast(f[1]+(on?': apagado':': prendido'));rerender();};
+/* V28.7 · detalle de cobros digitales, recargos por medio de pago y fiado: módulos con interruptor también en «Módulos» */
+function cobroMods(){if(!user||user.role!=='admin')return'';return FX.slice(0,3).map(f=>{let on=false;try{on=!!f[3]();}catch(e){}
+ return`<div class="vbm-row"><button class="vbm-sw ${on?'on':''}" data-act="vbfFx" data-k="${f[0]}" role="switch" aria-checked="${on}" aria-label="${esc(f[1])}"></button><span class="sp"><b>${esc(f[1])}</b><br><span class="sm mut">${esc(f[2])}</span></span></div>`;}).join('');}
 /* fiado apagado: no se ofrece al cobrar ni se puede elegir */
 if(typeof A.fpay==='function'){const o=A.fpay;A.fpay=function(el){if(el&&el.dataset&&el.dataset.m==='fiado'&&!fiadoOn())return toast('El fiado y la cuenta corriente están apagados (Configuración → Funciones).',1);return o.apply(this,arguments);};}
 if(typeof A.cobrar==='function'){const o=A.cobrar;A.cobrar=function(){try{if(!fiadoOn()&&typeof pos==='object'&&pos.method==='fiado')pos.method='efectivo';}catch(e){}return o.apply(this,arguments);};}
@@ -17086,6 +17129,7 @@ route=function(){const r=_rt.apply(this,arguments);if(!listo&&typeof SCREENS==='
    if(SCREENS.config&&!SCREENS.config._vbf){SCREENS.config._vbf=1;const o=SCREENS.config.render;SCREENS.config.render=function(){let h=o.apply(this,arguments);if(typeof h!=='string')return h;h=planTxt(h);const k='<div class="card vb-add';return h.includes(k)?h.replace(k,fxCard()+k):h+fxCard();};}
    if(SCREENS.modulos&&!SCREENS.modulos._vbf){SCREENS.modulos._vbf=1;const o=SCREENS.modulos.render;SCREENS.modulos.render=function(){let h=o.apply(this,arguments);if(typeof h!=='string')return h;h=planTxt(h);
      h=h.replace(/(<div class="vbm-list">)((?:<div class="vbm-row off-ro">[\s\S]*?<\/span><\/span><\/div>)+)/,(m,a,b)=>'<p class="vbf-fijos"><b>Siempre incluidos:</b> '+[...b.matchAll(/<b>([^<]+)<\/b>/g)].map(x=>x[1]).join(' · ')+'</p>'+a);
+     h=h.replace('<div class="vbm-list">',()=>'<div class="vbm-list">'+cobroMods());
      const i=h.indexOf('<div class="card"');return i>0?h.slice(0,i)+planCard()+h.slice(i):h+planCard();};}
   }catch(e){console.warn('vbf',e&&e.message);}
   try{if(typeof rerender==='function'&&curScreen)rerender();}catch(e){}}
@@ -18559,7 +18603,7 @@ td.rb.ux-has-th>.ux-tx{min-width:0}
 #ux-secnav.ux-mcfg .ux-chip:hover{border-color:var(--gold,#C8963E)}
 .ux-mc-i{font-size:1.35rem;line-height:1;flex:none;width:1.8rem;text-align:center}
 .ux-mc-t{display:flex;flex-direction:column;gap:.2rem;min-width:0}.ux-mc-t b{font-size:.92rem;line-height:1.2}
-.ux-mc-s{font-size:.78rem;color:var(--mut,#777);font-weight:500}.ux-mc-s.ok{color:#1f8f50;font-weight:600}.ux-mc-s.warn{color:#b8730c;font-weight:600}
+.ux-mc-s{overflow-wrap:anywhere;font-size:.78rem;color:var(--mut,#777);font-weight:500}.ux-mc-s.ok{color:#1f8f50;font-weight:600}.ux-mc-s.warn{color:#b8730c;font-weight:600}
 @media(min-width:1280px){#view.ux-mpv{padding-right:356px;position:relative}
  .ux-mpv-side{position:absolute;top:0;right:0;bottom:0;width:336px}
  .ux-phone-w{position:sticky;top:84px;display:flex;flex-direction:column;align-items:center;gap:.5rem}
@@ -19693,7 +19737,9 @@ const ASIS={tab:'hablar',pub:false,av:[],at:0,ia:null,iaMsg:'',cloud:null,hold:f
 /* demo de Vincular Business (no los sistemas de clientes que usan el mismo molde): se ve en todas; al elegir un plan en la vista previa, aparece sólo en VB Total */
 /* Telegram y WhatsApp: poner en true cuando estén instaladas en la nube las funciones «telegram» y «canales» de V27.89 */
 const ASIS_CANALES=true;
-const ASIS_DEMO=!IS_CLIENT&&(!!window.ASIS_TEST||/demo de Vincular Business/i.test(String((window.RAVE_DEMO||{}).slogan||'')));
+/* «muestra»: sistema de un cliente que todavía lo está evaluando (Membranas Salta, Repuestos T): se ve como en las demos, sin tocar sus datos */
+const ASIS_MUESTRA=!IS_CLIENT&&!!(window.RAVE_DEMO||{}).muestra;
+const ASIS_DEMO=!IS_CLIENT&&(!!window.ASIS_TEST||ASIS_MUESTRA||/demo de Vincular Business/i.test(String((window.RAVE_DEMO||{}).slogan||'')));
 if(typeof GI_MODS!=='undefined')GI_MODS.push({k:'asistia',t:'Asistente inteligente (voz, avisos e IA)',d:'Avisa solo lo urgente y las oportunidades (stock que se termina, vencimientos, lo que no se vende, combos, fechas, caja), responde por voz o escrito y puede atender clientes por Telegram y WhatsApp.'+(ASIS_DEMO?' En tu negocio viene con VB Total.':''),get plan(){return ASIS_DEMO&&!(S&&S.cfg&&S.cfg.planVisto)?'esencial':'total';},scr:'config'});
 const asisOn=()=>{try{return typeof giOn==='function'&&giOn('asistia')&&asCfg().on!==false;}catch(e){return false;}};
 const asisRol=()=>!user?'cliente':user.role==='admin'?'dueno':user.role==='supervisor'?'encargado':'vendedor';
@@ -19706,6 +19752,7 @@ function asisInit(){try{if(typeof giCfg!=='function'||!S||!S.cfg)return;const c=
  if(window.VB_ASIS&&!S.cfg.asisVB){S.cfg.asisVB=1;S.cfg.assistant=Object.assign({},S.cfg.assistant||{},{on:true,voice:true});}
  if(ASIS_DEMO&&c.asistia&&!S.cfg.asisDemo){S.cfg.asisDemo=1;S.cfg.assistant=Object.assign({},S.cfg.assistant||{},{on:true,voice:true,tts:false});
   /* datos de ejemplo para que se vea: lo más vendido queda con poco stock y otro producto tiene un lote por vencer */
+  if(ASIS_MUESTRA)return void document.documentElement.classList.toggle('asis-on',asisOn());
   const q={};S.sales.forEach(s=>{if(s.status==='ok'&&s.ts>now()-14*864e5)(s.items||[]).forEach(i=>{q[i.pid]=(q[i.pid]||0)+i.qty;});});
   const L=Object.keys(q).map(prod).filter(p=>p&&p.unit==='u'&&!isKit(p)&&!p.noStock&&p.stock>8&&!p.vars&&!p.variants).sort((a,b)=>q[b.id]-q[a.id]);if(L[0])L[0].stock=Math.max(1,Math.round(q[L[0].id]/10));
   if(L[1]&&typeof lotesL==='function'&&!lotesL().length&&!S.bc&&!SCREENS.gsocios){L[1].lotes=true;lotesL().push({id:'as-ej-lote',pid:L[1].id,cod:'EJ-12',vto:dkey(now()+5*864e5),ini:6,qty:6,cost:L[1].cost,est:'ACTIVO',ts:now()-20*864e5,user:'ejemplo'});}}}catch(e){}
@@ -20170,7 +20217,9 @@ html.rp-abierto,html.rp-abierto body{overflow:hidden}
    ===================================================================== */
 (function(){
 const K=()=>'vb_menu:'+(user?String(user.id||user.name||''):'');
-const fijo=()=>{try{return localStorage.getItem(K())==='fijo';}catch(e){return false;}};
+/* V28.7 · en las demos arranca fijo (se ven todas las funciones); en los sistemas de clientes, plegado. En los dos se cambia con el botón del pie. */
+const DE=!IS_CLIENT&&!!window.RAVE_DEMO;
+const fijo=()=>{let v=null;try{v=localStorage.getItem(K());}catch(e){}return v?v==='fijo':DE;};
 const H=document.documentElement,css=document.createElement('style');
 css.textContent=`
 #side .mp-gi{display:none;place-items:center;font-size:1.15rem;line-height:1}#side .mp-pin{all:unset;box-sizing:border-box;cursor:pointer;display:none;align-items:center;gap:.6rem;min-height:40px;padding:.3rem .55rem;border-radius:10px;border:1px solid rgba(255,255,255,.18);color:#e9e4da;font-size:.85rem;font-weight:600;white-space:nowrap}
@@ -20875,6 +20924,51 @@ V.integrar({sec:'Corralón',pantallas:['corrcalc','corrent','corrcta','corrstock
  nav:['presup','acopios','depositos'],qs:{corrprecios:'Inventario y precios'},secciones:()=>{try{if(typeof UX_GROUPS==='object')Object.values(UX_GROUPS).forEach(g=>{if(Array.isArray(g.items))g.items=g.items.filter(([i])=>!['presup','acopios','depositos'].includes(i));});['presup','acopios','depositos'].forEach(k=>{if(typeof UX_SEC_OF==='object')UX_SEC_OF[k]='Corralón';if(typeof QS_OF==='object')QS_OF[k]='Corralón';});}catch(e){}},
  login:[['supervisor','Supervisor: precios, cuentas y descuentos'],['vendedor','Vendedor: presupuestos, ventas y acopios'],['deposito','Depósito: stock, entregas y remitos']],
  home:u=>u&&u.role==='deposito'?'corrent':''});
+})();
+
+/* =====================================================================
+   V28.7 · MENÚ DE LAS DEMOS = MÓDULOS DE VINCULAR BUSINESS (sólo demos; va último, después de las capas de rubro)
+   · En la barra quedan los módulos oficiales. Las pantallas propias del rubro que repetían un módulo (confirmaciones, gift cards,
+     campañas, ventas y cobros, pedidos online, fotos, redes…) pasan a ser pestañas de ese módulo: no se quita ninguna función.
+   · No toca rutas, permisos ni datos: si una pantalla está oculta por permiso o plan, su pestaña tampoco aparece.
+   · Para sumar una pantalla nueva del rubro a un módulo, agregarla en JUNTAR.
+   ===================================================================== */
+(function(){
+if(typeof IS_CLIENT!=='undefined'&&IS_CLIENT)return;if(typeof UX_GROUPS!=='object'||typeof SCREENS!=='object')return;
+/* clave del módulo: [título, ícono, pestaña propia (si el módulo era una pantalla sola), pantallas que se suman] */
+const tt=(id,def)=>()=>(SCREENS[id]&&SCREENS[id].t)||def;
+const tWeb=UX_GROUPS.mweb&&UX_GROUPS.mweb.t;   /* ropa, bazar y ópticas: «Tienda online» */
+const JUNTAR={
+ atencion:[tt('crm','Atención al cliente'),'chat',['crm','Bandeja'],[['bccrm','Confirmaciones y reseñas'],['srvrec','Recordatorios'],['bcmkt','Listas automáticas'],['ur_mkt','Marketing']]],
+ club:[null,null,null,[['cli360','Cliente 360 y promos'],['bcgift','Gift cards'],['ur_ruleta','Ruleta']]],
+ inventario:[null,null,null,[['bcstock','Stock por sucursal'],['corrstock','Por depósito y patio'],['bcins','Insumos y costos'],['moda',null],['ur_fotos','Fotos y video']]],
+ precios:[null,null,null,[['corrprecios','Por proveedor'],['esttar','Tarifas'],['cmptar','Tarifas y temporada']]],
+ caja:[null,null,null,[['ur_ventas','Ventas'],['ur_pagos','Cobros']]],
+ reparto:[null,null,null,[['omni','Pedidos online'],['ur_envios','Envíos y tarifas'],['ur_andreani','Andreani'],['ur_correo','Correo Argentino']]],
+ web:[()=>((tWeb&&tWeb())||UX_TITLE.menuadmin||(SCREENS.menuadmin&&SCREENS.menuadmin.t)||'Menú público'),'globe',['menuadmin','Productos y secciones'],[['diseno','Diseño'],['ur_chk','Checkout y cobros']]],
+ integra:[()=>'Integraciones','gear',['integ','Integraciones'],[['ur_apps','Aplicaciones'],['ur_igfb','Instagram y Facebook'],['ur_wa','WhatsApp'],['ur_tiktok','TikTok'],['ur_gshop','Google Shopping'],['ur_gpt','ChatGPT Ads'],['ur_pin','Pinterest'],['ur_mktp','Marketplaces']]],
+ resumen:[()=>'Resumen','chart',['inicio','Resumen'],[['bimoda','Tablero'],['ur_stats','Ventas por canal']]],
+ equipo:[tt('personal','Personal y fichaje'),'users',['personal','Personal y fichaje'],[['portal','Mi portal'],['srvcom','Productividad'],['srvamb','Seguridad y equipamiento']]],
+ profes:[tt('bcbarb','Equipo y liquidación'),'users',['bcbarb','Liquidación'],[['bcrank','Ranking y trazabilidad']]]};
+/* «Mensajes de redes» era otra bandeja simulada, igual a la de Atención al cliente: queda sólo la oficial */
+if(SCREENS.ur_chat){SCREENS.ur_chat.show=()=>false;}
+function sacar(id){let t='';for(const g of Object.keys(UX_GROUPS)){const it=UX_GROUPS[g].items||[];const i=it.findIndex(x=>x[0]===id);if(i>=0){t=it[i][1];it.splice(i,1);}}return t;}
+function aplicar(){
+ for(const k of Object.keys(JUNTAR)){const[t,icon,propia,hijas]=JUNTAR[k];const H=hijas.filter(x=>SCREENS[x[0]]);if(!H.length)continue;
+  let G=UX_GROUPS[k];if(!G){if(!propia||!SCREENS[propia[0]])continue;sacar(propia[0]);G=UX_GROUPS[k]={t,icon:(SCREENS[propia[0]].icon)||icon,items:[propia.slice()]};}
+  const jefe=G.items[0]&&G.items[0][0];if(!jefe)continue;
+  H.forEach(([id,n])=>{if(G.items.some(x=>x[0]===id))return;const viejo=sacar(id);G.items.push([id,n||viejo||SCREENS[id].t]);});
+  /* todas en la sección y en el lugar del módulo */
+  const f=NAV.find(x=>x[0]===jefe);[...H].reverse().forEach(([id])=>{const i=NAV.findIndex(x=>x[0]===id);const r=i>=0?NAV.splice(i,1)[0]:[id,''];if(f){r[1]=f[1];NAV.splice(NAV.indexOf(f)+1,0,r);}else if(i>=0)NAV.splice(i,0,r);});
+  G.items.forEach(([id])=>{[typeof UX_SEC_OF==='object'&&UX_SEC_OF,typeof QS_OF==='object'&&QS_OF].forEach(M=>{if(M&&M[jefe])M[id]=M[jefe];});});}
+ /* grupos del rubro que quedaron sin pantallas */
+ Object.keys(UX_GROUPS).forEach(g=>{if(!(UX_GROUPS[g].items||[]).length)delete UX_GROUPS[g];});}
+/* «Vender» del Resumen con el color del rubro (salía dorado) */
+try{const c=document.createElement('style');c.textContent='html:not([data-theme=dark]) #qa-grid button.pri{background:color-mix(in srgb,var(--gold) 80%,#000)!important;border-color:transparent!important;color:#fff!important}html:not([data-theme=dark]) #qa-grid button.pri small,html:not([data-theme=dark]) #qa-grid button.pri b{color:#fff!important}';(document.head||document.documentElement).appendChild(c);}catch(e){}
+const ap=()=>{try{aplicar();}catch(e){console.warn('demoMenu',e&&e.message);}};
+ap();const _rt=route;route=function(){ap();return _rt.apply(this,arguments);};
+/* las capas de rubro vuelven a fijar sus secciones al cambiar de rubro */
+const _sh=uxSideHTML;uxSideHTML=function(){ap();return _sh.apply(this,arguments);};
 })();
 
 </script>
