@@ -27,7 +27,7 @@
    "purpose": "maskable"
   }
  ],
- "id": "./?app=sistema",
+ "id": "/?app=sistema&de=vb-demo-vb-demo-corralon-v2",
  "name": "Corralón y Ferretería Demo · Sistema",
  "short_name": "Corralón",
  "description": "Sistema de gestión: ventas, caja, stock, clientes, reparto y seguridad.",
